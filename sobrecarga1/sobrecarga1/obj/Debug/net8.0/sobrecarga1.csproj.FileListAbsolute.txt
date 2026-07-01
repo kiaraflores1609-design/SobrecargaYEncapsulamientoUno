@@ -1,0 +1,14 @@
+C:\Users\PC-1\source\repos\sobrecarga1\sobrecarga1\bin\Debug\net8.0\sobrecarga1.exe
+C:\Users\PC-1\source\repos\sobrecarga1\sobrecarga1\bin\Debug\net8.0\sobrecarga1.deps.json
+C:\Users\PC-1\source\repos\sobrecarga1\sobrecarga1\bin\Debug\net8.0\sobrecarga1.runtimeconfig.json
+C:\Users\PC-1\source\repos\sobrecarga1\sobrecarga1\bin\Debug\net8.0\sobrecarga1.dll
+C:\Users\PC-1\source\repos\sobrecarga1\sobrecarga1\bin\Debug\net8.0\sobrecarga1.pdb
+C:\Users\PC-1\source\repos\sobrecarga1\sobrecarga1\obj\Debug\net8.0\sobrecarga1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC-1\source\repos\sobrecarga1\sobrecarga1\obj\Debug\net8.0\sobrecarga1.AssemblyInfoInputs.cache
+C:\Users\PC-1\source\repos\sobrecarga1\sobrecarga1\obj\Debug\net8.0\sobrecarga1.AssemblyInfo.cs
+C:\Users\PC-1\source\repos\sobrecarga1\sobrecarga1\obj\Debug\net8.0\sobrecarga1.csproj.CoreCompileInputs.cache
+C:\Users\PC-1\source\repos\sobrecarga1\sobrecarga1\obj\Debug\net8.0\sobrecarga1.dll
+C:\Users\PC-1\source\repos\sobrecarga1\sobrecarga1\obj\Debug\net8.0\refint\sobrecarga1.dll
+C:\Users\PC-1\source\repos\sobrecarga1\sobrecarga1\obj\Debug\net8.0\sobrecarga1.pdb
+C:\Users\PC-1\source\repos\sobrecarga1\sobrecarga1\obj\Debug\net8.0\sobrecarga1.genruntimeconfig.cache
+C:\Users\PC-1\source\repos\sobrecarga1\sobrecarga1\obj\Debug\net8.0\ref\sobrecarga1.dll
